@@ -1,0 +1,6 @@
+{
+  "name": "PromptCraft - 1-Click SEO Blog Post Prompt Generator for Claude AI",
+  "description": "Generate comprehensive, battle-tested SEO blog post prompts for Claude AI with custom keywords, YouTube embeds, research guidelines, schema FAQ, and rich structure controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
